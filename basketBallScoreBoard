@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball score board</title>
+    <link rel="stylesheet" href="basketball.css">
+</head>
+<body>
+    <div class="container">
+        <div class="home">
+            <h1>HOME</h1>
+            <div id="home-score"><input id="home-score-value" value="0"></div>
+            <button onclick="addHomeScore1()">+1 </button>
+            <button onclick="addHomeScore2()">+2 </button>
+            <button onclick="addHomeScore3()">+3 </button>
+        </div>
+
+        <div class="away">
+            <h1>AWAY</h1>
+            <div id="away-score"><input id="away-score-value" value="0"></div>
+            <button onclick="addAwayScore1()">+1 </button>
+            <button onclick="addAwayScore2()">+2 </button>
+            <button onclick="addAwayScore3()">+3 </button>
+        </div>
+
+        <div class="reset">
+            <button onclick="resetScores()">Reset Scores</button>
+        </div>
+    </div>
+        <!-- <div class="footer">
+            <h3>Created by Your Name</h3>
+        </div> -->
+    <script src="basketBall.js"></script>
+</body>
+</html>
